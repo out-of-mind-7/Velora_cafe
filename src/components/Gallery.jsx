@@ -1,5 +1,5 @@
 import styles from './Gallery.module.css'
-import { useReveal } from '../hooks/useReveal'
+import { useReveal } from '../hooks/UseReveal'
 
 const IMAGES = [
   '/g1.jpeg',
