@@ -1,5 +1,5 @@
 import styles from './Hero.module.css'
-import { useReveal } from '../hooks/useReveal'
+import { useReveal } from '../hooks/UseReveal'
 import { useState } from 'react'
 
 export default function RestaurantHero() {

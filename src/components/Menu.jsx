@@ -1,5 +1,5 @@
 import styles from './Menu.module.css'
-import { useReveal } from '../hooks/useReveal'
+import { useReveal } from '../hooks/UseReveal'
 
 const ITEMS = [
   {
